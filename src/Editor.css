@@ -1,0 +1,13 @@
+.input-btn {
+    margin-left: 15px;
+    margin-bottom: 10px;
+    font-size: 1.2rem;
+}
+ul {
+    list-style-type: none;
+    font-size: 1.4rem;
+}
+.input-field {
+    width: 200px;
+    height: 25px;
+}
